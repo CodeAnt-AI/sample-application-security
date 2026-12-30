@@ -1,0 +1,1 @@
+{"rules": [{"id": "i51491-local-rule", "description": "i51491 local test rule", "files": ["*.py"], "scope": ["pr"]}]}
